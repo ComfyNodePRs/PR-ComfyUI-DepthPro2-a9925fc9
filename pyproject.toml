@@ -1,7 +1,7 @@
 [project]
 name = "kaski-depthpro2"
 description = "ComfyUI nodes for metric image and video depth estimation using Apple Depth Pro 2."
-version = "0.1.0"
+version = "0.1.1"
 license = { text = "See README.md and apple_backend/LICENSE" }
 requires-python = ">=3.11"
 dependencies = [
@@ -15,6 +15,6 @@ Repository = "https://github.com/kaski23/ComfyUI-DepthPro2"
 
 [tool.comfy]
 PublisherId = "kaski"
-DisplayName = "Kaski's Depth Pro 2"
+DisplayName = "Apple Depth Pro 2"
 
 Icon = "" # Optional: add a direct URL to your icon.
